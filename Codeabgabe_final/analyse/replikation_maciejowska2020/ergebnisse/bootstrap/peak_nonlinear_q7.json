@@ -1,0 +1,20 @@
+{
+  "key": "peak_nonlinear_q7",
+  "fingerprint": "134a0b91815114d6f82b808223017becc02632b0c7fcb42eeb572ddf0ee9953e",
+  "index": "peak",
+  "model": "nonlinear",
+  "quantile": 0.7,
+  "completed": 1000,
+  "repetitions": 1000,
+  "seed_entropy": [
+    20261129,
+    2,
+    2,
+    7
+  ],
+  "block_length": 10,
+  "elapsed_seconds": 8.484230136004044,
+  "max_relative_objective_gap": 1.2768502843301837e-13,
+  "status": "complete",
+  "resampling": "New independent block resamples per quantile as in original code"
+}

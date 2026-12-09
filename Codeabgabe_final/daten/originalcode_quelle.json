@@ -1,0 +1,9 @@
+{
+  "source": "https://data.mendeley.com/datasets/k4x4558nvb/1",
+  "doi": "10.17632/k4x4558nvb.1",
+  "sha256": {
+    "bootsrap_qr.m": "eb2bf0cbf1bd12c4f81083f9a27156be410d2fcdc6c4ad3629a0ce212a07481f",
+    "program_all_days.m": "74ad030c404547b3fc5ba416136bba79de86d35ca6b5108480c810218a1e36b2",
+    "rq.m": "0e7653d2cbedd1d5a45b4490906ba072a893680ac9816446ff5c56c290a10c62"
+  }
+}

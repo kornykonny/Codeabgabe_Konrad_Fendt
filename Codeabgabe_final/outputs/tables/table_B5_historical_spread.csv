@@ -1,0 +1,19 @@
+Index,Source,Load,Published,Published × 4,Reconstruction
+Daily,Wind,Low,0.179,0.716,0.680
+Daily,Wind,Middle,0.010,0.040,0.077
+Daily,Wind,High,-0.184,-0.736,-0.723
+Daily,Solar,Low,0.104,0.416,0.139
+Daily,Solar,Middle,-0.181,-0.724,-0.671
+Daily,Solar,High,-0.113,-0.452,-1.292
+Peak,Wind,Low,-0.004,-0.016,0.061
+Peak,Wind,Middle,-0.029,-0.116,-0.184
+Peak,Wind,High,-0.295,-1.180,-0.941
+Peak,Solar,Low,0.009,0.036,-0.478
+Peak,Solar,Middle,-0.176,-0.704,-0.707
+Peak,Solar,High,-0.115,-0.460,-1.876
+Off-peak,Wind,Low,0.104,0.416,0.383
+Off-peak,Wind,Middle,0.019,0.076,0.091
+Off-peak,Wind,High,-0.058,-0.232,-0.294
+Off-peak,Solar,Low,0.057,0.228,2.031
+Off-peak,Solar,Middle,-0.386,-1.544,-2.432
+Off-peak,Solar,High,-5.478,-21.912,4.839

@@ -1,0 +1,14 @@
+{
+  "job": "early_daily_nonlinear_henry_hub_q8",
+  "fingerprint": "00f6fc500997e9ad401249304bd4f9ca49f669acc5316007bf990ffcaa12558f",
+  "resample_sha256": "86a168ab345d4d907a53277c8f16cedf1b416fdb3228aa42f231c99d8c46683c",
+  "calendar_resample": "early",
+  "quantile": 0.8,
+  "completed": 1000,
+  "repetitions": 1000,
+  "effective_rows_min": 1079,
+  "effective_rows_max": 1096,
+  "max_relative_objective_gap": 1.0222195342134648e-12,
+  "elapsed_seconds": 20.940967642999567,
+  "status": "complete"
+}

@@ -1,0 +1,20 @@
+{
+  "key": "offpeak_linear_q8",
+  "fingerprint": "652b25feaf6c05ee068241b92a127346acef8e0b3389af491b09f42d4049b698",
+  "index": "offpeak",
+  "model": "linear",
+  "quantile": 0.8,
+  "completed": 1000,
+  "repetitions": 1000,
+  "seed_entropy": [
+    20261129,
+    3,
+    1,
+    8
+  ],
+  "block_length": 14,
+  "elapsed_seconds": 11.066942621997441,
+  "max_relative_objective_gap": 3.787990681100904e-15,
+  "status": "complete",
+  "resampling": "New independent block resamples per quantile as in original code"
+}

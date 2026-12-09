@@ -1,0 +1,15 @@
+{
+  "period": "late",
+  "quantile": 0.2,
+  "calendar_length": 1096,
+  "repetitions": 1000,
+  "block_length": 14,
+  "seed_entropy": [
+    2026112902,
+    2,
+    14,
+    2
+  ],
+  "sha256": "8fc4ff8a65a50d6fb1c312ce31ff99215d3ce177efe849185d8e532c13bfb723",
+  "use": "Shared across windows and models within this period and quantile"
+}

@@ -1,0 +1,14 @@
+{
+  "job": "early_daily_nonlinear_t20_80_q6",
+  "fingerprint": "b74e427b3b0205821ef59762f08f75ebbee66552412a8169a688db48e97df0a5",
+  "resample_sha256": "3474c2778ab35e4016b8e61bc328f553e172387f2a0989a63235f0368260790e",
+  "calendar_resample": "early",
+  "quantile": 0.6,
+  "completed": 1000,
+  "repetitions": 1000,
+  "effective_rows_min": 1080,
+  "effective_rows_max": 1096,
+  "max_relative_objective_gap": 4.870972952976993e-13,
+  "elapsed_seconds": 20.38635676099966,
+  "status": "complete"
+}

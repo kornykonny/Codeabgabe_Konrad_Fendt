@@ -1,0 +1,20 @@
+{
+  "key": "daily_nonlinear_q4",
+  "fingerprint": "e5262a807ecef8cc267dcfd7ab8a4a5b374a6d4066f3cb9b27d7d1bdd6f47edd",
+  "index": "daily",
+  "model": "nonlinear",
+  "quantile": 0.4,
+  "completed": 1000,
+  "repetitions": 1000,
+  "seed_entropy": [
+    20261129,
+    1,
+    2,
+    4
+  ],
+  "block_length": 14,
+  "elapsed_seconds": 15.627394375995209,
+  "max_relative_objective_gap": 9.439314616901421e-14,
+  "status": "complete",
+  "resampling": "New independent block resamples per quantile as in original code"
+}

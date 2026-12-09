@@ -1,0 +1,22 @@
+{
+  "key": "daily_nonlinear_t15_85_q8",
+  "fingerprint": "ca8e1ab646e1f85aa3fbf57b7762f0cd170edbecb815c7b2049a70b443b9ae6f",
+  "index": "daily",
+  "model": "nonlinear",
+  "quantile": 0.8,
+  "completed": 1000,
+  "repetitions": 1000,
+  "seed_entropy": [
+    20261129,
+    1,
+    2,
+    8,
+    15,
+    85
+  ],
+  "block_length": 14,
+  "elapsed_seconds": 15.038200515999051,
+  "max_relative_objective_gap": 3.2722060593532597e-13,
+  "status": "complete",
+  "resampling": "New independent block resamples per quantile as in original code"
+}

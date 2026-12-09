@@ -1,0 +1,14 @@
+{
+  "job": "late_daily_linear_q1",
+  "fingerprint": "3bb8bd78e67b5e5977d4142b3e6aa759e873a8a5b270927c6f5402d1d9c15195",
+  "completed": 1000,
+  "repetitions": 1000,
+  "resample_sha256": "975f44b0b8dada28472fe4fdc5030b0674d740283ed12f27be25a2ef9e521cf5",
+  "calendar_resample": "late",
+  "quantile": 0.1,
+  "effective_rows_min": 1075,
+  "effective_rows_max": 1096,
+  "max_relative_objective_gap": 3.1250174089257614e-13,
+  "elapsed_seconds": 15.879084365999915,
+  "status": "complete"
+}

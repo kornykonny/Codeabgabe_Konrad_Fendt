@@ -1,0 +1,14 @@
+{
+  "job": "late_peak_nonlinear_q3",
+  "fingerprint": "7c3f1f505959e611038e7273c89ce4b77f04b87e517da5e68d9d75027992928b",
+  "completed": 1000,
+  "repetitions": 1000,
+  "resample_sha256": "645e75e76b890088ea071bbc15d9348f03a01cf8036a92f46860e9fb84548995",
+  "calendar_resample": "late",
+  "quantile": 0.3,
+  "effective_rows_min": 722,
+  "effective_rows_max": 773,
+  "max_relative_objective_gap": 1.8261249739500463e-14,
+  "elapsed_seconds": 10.956696031999854,
+  "status": "complete"
+}

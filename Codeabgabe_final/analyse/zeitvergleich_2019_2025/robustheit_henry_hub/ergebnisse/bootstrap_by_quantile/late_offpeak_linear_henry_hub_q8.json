@@ -1,0 +1,14 @@
+{
+  "job": "late_offpeak_linear_henry_hub_q8",
+  "fingerprint": "0c7cae36a54a5f370ed7fcc04cf1a802d0dd11aae1539a7f5b3ebc8547bb6450",
+  "resample_sha256": "d49f1f673f8d0484f38a58af20a9f2e1eef772ce6e8086ad0a7afaf645a7b0ed",
+  "calendar_resample": "late",
+  "quantile": 0.8,
+  "completed": 1000,
+  "repetitions": 1000,
+  "effective_rows_min": 1077,
+  "effective_rows_max": 1096,
+  "max_relative_objective_gap": 8.47936150004745e-15,
+  "elapsed_seconds": 14.599420501999703,
+  "status": "complete"
+}

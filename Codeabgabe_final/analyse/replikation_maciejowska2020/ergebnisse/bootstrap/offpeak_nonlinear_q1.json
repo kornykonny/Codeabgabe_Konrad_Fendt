@@ -1,0 +1,20 @@
+{
+  "key": "offpeak_nonlinear_q1",
+  "fingerprint": "fbab691cdb46a00bc92959b628c0edbe9c7046fa95c026f104b76e82805bc78f",
+  "index": "offpeak",
+  "model": "nonlinear",
+  "quantile": 0.1,
+  "completed": 1000,
+  "repetitions": 1000,
+  "seed_entropy": [
+    20261129,
+    3,
+    2,
+    1
+  ],
+  "block_length": 14,
+  "elapsed_seconds": 14.658883699004946,
+  "max_relative_objective_gap": 2.1294572434238235e-13,
+  "status": "complete",
+  "resampling": "New independent block resamples per quantile as in original code"
+}

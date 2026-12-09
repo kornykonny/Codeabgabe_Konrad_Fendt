@@ -1,0 +1,7 @@
+Time contrast,Robust,Checks with intervals including zero
+"Wind median, all nine contrasts",Yes,
+"Solar median, middle-load Daily and low- and middle-load Peak",Yes,
+"Wind spread, middle-load Peak",No,P20/P80
+"Wind spread, middle-load Off-peak",No,"P15/P85, without Q4 2021"
+"Solar spread, high-load Daily",No,Henry Hub
+"Solar spread, high-load Peak",No,"Henry Hub, without Q4 2021"

@@ -1,0 +1,14 @@
+{
+  "job": "late_peak_nonlinear_henry_hub_q4",
+  "fingerprint": "dd9a2a2c73413f7881e6cdf50d7c626eff8ffd59851a1224972cad086064ceb9",
+  "resample_sha256": "e073d76c606fb8631f05c34dd7e1c5d55e821bb901b5e81bf12d08cde188df4e",
+  "calendar_resample": "late",
+  "quantile": 0.4,
+  "completed": 1000,
+  "repetitions": 1000,
+  "effective_rows_min": 722,
+  "effective_rows_max": 771,
+  "max_relative_objective_gap": 9.19867507076416e-14,
+  "elapsed_seconds": 12.99709431700012,
+  "status": "complete"
+}

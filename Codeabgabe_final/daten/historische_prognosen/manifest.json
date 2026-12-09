@@ -1,0 +1,234 @@
+[
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "load_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201412312300",
+      "periodEnd": "201512312300",
+      "documentType": "A65",
+      "processType": "A01",
+      "outBiddingZone_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:38:09.172541+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 1,
+    "result": "observations",
+    "file": "DE_country_load_forecast_201412312300_201512312300.xml",
+    "sha256": "9f5bc18985c7b3ee79fd20ee5d1666bf0962290dae0b7f762b6cdf1bd1bba828",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  },
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "generation_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201412312300",
+      "periodEnd": "201512312300",
+      "documentType": "A69",
+      "processType": "A01",
+      "in_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:38:33.193567+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 3,
+    "result": "observations",
+    "file": "DE_country_generation_forecast_201412312300_201512312300.xml",
+    "sha256": "1b9169dbf05b3d1d7b6236722b402062c5ddc5440315ec6b0c870c93e08cafbd",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  },
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "load_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201512312300",
+      "periodEnd": "201612312300",
+      "documentType": "A65",
+      "processType": "A01",
+      "outBiddingZone_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:38:59.192840+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 1,
+    "result": "observations",
+    "file": "DE_country_load_forecast_201512312300_201612312300.xml",
+    "sha256": "1125f2490f01359fc1b9ba459012bf71c736778f61744c605a1bb4a92f1c0a55",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  },
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "generation_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201512312300",
+      "periodEnd": "201612312300",
+      "documentType": "A69",
+      "processType": "A01",
+      "in_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:39:08.945548+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 3,
+    "result": "observations",
+    "file": "DE_country_generation_forecast_201512312300_201612312300.xml",
+    "sha256": "4511e988767d52694d410a5773c1b9759f9fc09ca0759d288c7106b191787e71",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  },
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "load_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201612312300",
+      "periodEnd": "201712312300",
+      "documentType": "A65",
+      "processType": "A01",
+      "outBiddingZone_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:39:23.511460+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 1,
+    "result": "observations",
+    "file": "DE_country_load_forecast_201612312300_201712312300.xml",
+    "sha256": "83d6ea2eb32edad0cecc6062467a27cced13690f334f53eca4be99a9807e656f",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  },
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "generation_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201612312300",
+      "periodEnd": "201712312300",
+      "documentType": "A69",
+      "processType": "A01",
+      "in_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:39:33.711651+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 3,
+    "result": "observations",
+    "file": "DE_country_generation_forecast_201612312300_201712312300.xml",
+    "sha256": "d57e1ef990f8417054024b607e1e9b7e73b24ff0732f6cceb83b9e0eeb97df75",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  },
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "load_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201712312300",
+      "periodEnd": "201801292300",
+      "documentType": "A65",
+      "processType": "A01",
+      "outBiddingZone_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:39:58.486058+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 1,
+    "result": "observations",
+    "file": "DE_country_load_forecast_201712312300_201801292300.xml",
+    "sha256": "6d8ecdafb2645deb4f60bd218439952cd376b2c937e92b550e9f735434ace81d",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  },
+  {
+    "area": "DE_country",
+    "eic": "10Y1001A1001A83F",
+    "kind": "generation_forecast",
+    "endpoint": "https://web-api.tp.entsoe.eu/api",
+    "parameters": {
+      "periodStart": "201712312300",
+      "periodEnd": "201801292300",
+      "documentType": "A69",
+      "processType": "A01",
+      "in_Domain": "10Y1001A1001A83F"
+    },
+    "retrieved_utc": "2026-11-28T22:40:05.520555+00:00",
+    "http_status": 200,
+    "document_root": "GL_MarketDocument",
+    "series_count": 3,
+    "result": "observations",
+    "file": "DE_country_generation_forecast_201712312300_201801292300.xml",
+    "sha256": "d0eb0b83c17a7ee5ce9367370f1634e67ac7c0bfb8432a1c817d799c0bac7688",
+    "domains": [
+      "10Y1001A1001A83F"
+    ],
+    "units": [
+      "MAW"
+    ],
+    "resolutions": [
+      "PT15M"
+    ]
+  }
+]

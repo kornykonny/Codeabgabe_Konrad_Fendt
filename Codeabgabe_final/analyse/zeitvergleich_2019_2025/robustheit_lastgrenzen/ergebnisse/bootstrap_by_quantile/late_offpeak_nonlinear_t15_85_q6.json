@@ -1,0 +1,14 @@
+{
+  "job": "late_offpeak_nonlinear_t15_85_q6",
+  "fingerprint": "280ee8cf6ed93d8aea128df9e652da7422ea9242ffad8b16cbb0cf7f61c2015d",
+  "resample_sha256": "05d4c105af3a932003174955c2d9c201fdbe85fb0d48ccdcdea47f6ce6583499",
+  "calendar_resample": "late",
+  "quantile": 0.6,
+  "completed": 1000,
+  "repetitions": 1000,
+  "effective_rows_min": 1074,
+  "effective_rows_max": 1096,
+  "max_relative_objective_gap": 1.2076460998167906e-13,
+  "elapsed_seconds": 20.48079311500078,
+  "status": "complete"
+}

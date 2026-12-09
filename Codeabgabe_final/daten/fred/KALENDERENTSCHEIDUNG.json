@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-29",
+  "source_choice": "Henry Hub after TTF spot coverage review and user decision",
+  "calendar_rule_approved": true,
+  "rule": "For each German delivery day use the latest independently observed gas price and USD-per-EUR rate with observation date at most the previous calendar day; divide USD gas price by USD-per-EUR rate",
+  "scope": "2019–2021 and 2023–2025, daily/peak/offpeak; linear and load-interacted gas controls",
+  "original_calendar_identity_claimed": false,
+  "historical_release_time_reconstruction_claimed": false
+}

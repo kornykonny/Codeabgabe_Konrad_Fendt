@@ -1,0 +1,14 @@
+{
+  "job": "late_daily_linear_henry_hub_q9",
+  "fingerprint": "bfa5b751056d66196974c58b191011302aed3773cfe49993f65cb154fb55d99c",
+  "resample_sha256": "85ec3406327f040fbe987e91a6e450e75285bddc4c20ccd0f9f9a4d038f6b27a",
+  "calendar_resample": "late",
+  "quantile": 0.9,
+  "completed": 1000,
+  "repetitions": 1000,
+  "effective_rows_min": 1076,
+  "effective_rows_max": 1096,
+  "max_relative_objective_gap": 5.749424731114107e-14,
+  "elapsed_seconds": 12.443899838999641,
+  "status": "complete"
+}

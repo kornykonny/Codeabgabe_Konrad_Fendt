@@ -1,0 +1,20 @@
+{
+  "key": "peak_linear_q5",
+  "fingerprint": "9840cd700907af89cb8e271f6830a86a95c92ba1781324d7a81a31a72a95c0ee",
+  "index": "peak",
+  "model": "linear",
+  "quantile": 0.5,
+  "completed": 1000,
+  "repetitions": 1000,
+  "seed_entropy": [
+    20261129,
+    2,
+    1,
+    5
+  ],
+  "block_length": 10,
+  "elapsed_seconds": 6.572306038004172,
+  "max_relative_objective_gap": 1.9404003699324164e-15,
+  "status": "complete",
+  "resampling": "New independent block resamples per quantile as in original code"
+}

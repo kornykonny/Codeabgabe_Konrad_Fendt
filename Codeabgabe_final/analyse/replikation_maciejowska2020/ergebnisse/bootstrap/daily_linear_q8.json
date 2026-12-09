@@ -1,0 +1,20 @@
+{
+  "key": "daily_linear_q8",
+  "fingerprint": "c4ab8f9f53539cbdef2cd643de6e37a6bc9295856f2067f5e588279d3fa13854",
+  "index": "daily",
+  "model": "linear",
+  "quantile": 0.8,
+  "completed": 1000,
+  "repetitions": 1000,
+  "seed_entropy": [
+    20261129,
+    1,
+    1,
+    8
+  ],
+  "block_length": 14,
+  "elapsed_seconds": 11.276127406999876,
+  "max_relative_objective_gap": 1.3828617162553507e-14,
+  "status": "complete",
+  "resampling": "New independent block resamples per quantile as in original code"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2018-12-01&coed=2025-12-31",
+  "retrieved_utc": "2026-11-29T12:33:51.817181+00:00",
+  "bytes": 32797,
+  "sha256": "a18dd84342a73819f0627ad463aa7236ef704113abb742931de72c406f203189"
+}
